@@ -24,7 +24,7 @@ module.exports = {
         '^.+\\.[jt]sx?$': "<rootDir>config/jest/tsTransform.js",
     },
     "transformIgnorePatterns": [
-        "[/\\\\]node_modules/(?!(axios)/).+\\.(js|jsx|ts|tsx|cjs)$",
+        "[/\\\\]node_modules/(?!(axios|uuid)/).+\\.(js|jsx|ts|tsx|cjs)$",
         "^.+\\.module\\.(css|sass|scss)$"
     ],
     "moduleNameMapper": {
